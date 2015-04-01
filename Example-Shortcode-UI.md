@@ -1,1 +1,0 @@
-[Install the demo plugin using this snippet](https://gist.github.com/Mte90/cb8a0e37565d219062ec).

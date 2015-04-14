@@ -1,3 +1,5 @@
+Available Shortcode UI attribute fields include: `text, checkbox, textarea, radio, select, email, url, number, date, attachment`.
+
 ```
 add_action( 'init', function() {
 

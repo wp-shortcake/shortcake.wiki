@@ -4,4 +4,4 @@ Per Søderlind [@soderlind](https://twitter.com/soderlind) uses Shortcake to ins
 
 WordPress.org Plugins:
 
-* [BeerXML Shortcode](https://wordpress.org/plugins/beerxml-shortcode/
+* [BeerXML Shortcode](https://wordpress.org/plugins/beerxml-shortcode/)

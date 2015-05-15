@@ -1,5 +1,7 @@
 These plugins have integrated Shortcake support:
 * [BeerXML Shortcode](https://github.com/dbspringer/beerxml-plugin)
   * See: https://github.com/dbspringer/beerxml-plugin/blob/master/includes/admin.php#L194
+* [Auto iFrame](https://wordpress.org/plugins/auto-iframe/)
+* [WP Statistics](https://wordpress.org/support/plugin/wp-statistics)
 
 Add your own!

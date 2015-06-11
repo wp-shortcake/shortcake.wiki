@@ -1,6 +1,6 @@
 Here's how you can use a `select` field with pre-populated options within the registration of your Shortcode UI.
 
-```
+```php
 array(
     'label' => 'Field Label',
     'attr' => 'yourshortcodeattribute',
@@ -19,7 +19,19 @@ array(
     'label'    => __( 'Number of Items', 'your-text-domain' ),
     'attr'     => 'items',
     'type'     => 'select',
-    'options'  => array_combine( range( 1, 20 ), range( 1, 20 ) ), // Matches the key to value, starting with 1
+    'options'  => array_combine( range( 1, 7 ), range( 1, 7 ) ),
     'multiple' => false,
     ),
+```
+produces:
+```html
+<select name="items" id="shortcode-ui-items-c300" placeholder="">
+  <option value="1" selected="">1</option>
+  <option value="2">2</option>
+  <option value="3">3</option>
+  <option value="4">4</option>
+  <option value="5">5</option>
+  <option value="6">6</option>
+  <option value="7">7</option>
+</select>
 ```

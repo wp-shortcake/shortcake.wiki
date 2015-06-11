@@ -12,3 +12,14 @@ array(
     ),
 ),
 ```
+
+If you're using `select` for number range, you can shorten the `'options'` value:
+```php
+array(
+    'label'    => __( 'Number of Items', 'your-text-domain' ),
+    'attr'     => 'items',
+    'type'     => 'select',
+    'options'  => array_combine( range( 1, 20 ), range( 1, 20 ) ), // Matches the key to value, starting with 1
+    'multiple' => false,
+    ),
+```

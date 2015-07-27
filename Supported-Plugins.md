@@ -4,5 +4,6 @@ These plugins have integrated Shortcake support:
 * [Auto iFrame](https://wordpress.org/plugins/auto-iframe/)
 * [WP Statistics](https://wordpress.org/support/plugin/wp-statistics)
 * [Twitter](https://github.com/twitter/wordpress "Twitter plugin for WordPress")
+* [Shortcake Bakery](https://wordpress.org/plugins/shortcake-bakery/)
 
 Add your own!

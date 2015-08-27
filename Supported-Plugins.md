@@ -5,6 +5,6 @@ These plugins have integrated Shortcake support:
 * [WP Statistics](https://wordpress.org/support/plugin/wp-statistics)
 * [Twitter](https://github.com/twitter/wordpress "Twitter plugin for WordPress")
 * [Shortcake Bakery](https://wordpress.org/plugins/shortcake-bakery/)
-* [ProfilePress](wordpress.org/plugins/ppress/)
+* [ProfilePress](https://wordpress.org/plugins/ppress/)
 
 Add your own!

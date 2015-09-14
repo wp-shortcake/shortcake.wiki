@@ -9,7 +9,7 @@ file on the `enqueue_shortcode_ui` hook:
 
     add_action( 'enqueue_shortcode_ui', function() { 
         wp_enqueue_script( 'my-shortcode-ui', plugin_dir_url( __FILE__ ) . 'my-shortcode-ui.js' );
-    }
+    });
 
 In that file, call `wp.shortcake.hooks.addAction()` to attach a listener
 to an attribute. The hook which is called is `{shortcode}.{attribute}`.

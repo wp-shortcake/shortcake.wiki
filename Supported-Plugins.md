@@ -6,5 +6,6 @@ These plugins have integrated Shortcake support:
 * [Twitter](https://github.com/twitter/wordpress "Twitter plugin for WordPress")
 * [Shortcake Bakery](https://wordpress.org/plugins/shortcake-bakery/)
 * [ProfilePress](https://wordpress.org/plugins/ppress/)
+* [MDL Shortcodes](https://wordpress.org/plugins/mdl-shortcodes/)
 
 Add your own!

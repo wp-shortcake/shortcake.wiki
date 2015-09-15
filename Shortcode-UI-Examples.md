@@ -6,3 +6,4 @@ WordPress.org Plugins:
 
 * [BeerXML Shortcode](https://wordpress.org/plugins/beerxml-shortcode/)
 * [Shortcake Bakery](https://wordpress.org/plugins/shortcake-bakery/)
+* [MDL Shortcodes](https://wordpress.org/plugins/mdl-shortcodes/)

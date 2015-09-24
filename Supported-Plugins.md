@@ -7,5 +7,6 @@ These plugins have integrated Shortcake support:
 * [Shortcake Bakery](https://wordpress.org/plugins/shortcake-bakery/)
 * [ProfilePress](https://wordpress.org/plugins/ppress/)
 * [MDL Shortcodes](https://wordpress.org/plugins/mdl-shortcodes/)
+* [Event Post](https://wordpress.org/plugins/event-post/)
 
 Add your own!

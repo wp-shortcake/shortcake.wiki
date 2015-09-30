@@ -8,5 +8,6 @@ These plugins have integrated Shortcake support:
 * [ProfilePress](https://wordpress.org/plugins/ppress/)
 * [MDL Shortcodes](https://wordpress.org/plugins/mdl-shortcodes/)
 * [Event Post](https://wordpress.org/plugins/event-post/)
+* [Google Docs Shortcode](https://wordpress.org/plugins/google-docs-shortcode/)
 
 Add your own!

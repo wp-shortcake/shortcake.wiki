@@ -2,6 +2,9 @@
 
 Per Søderlind [@soderlind](https://twitter.com/soderlind) uses Shortcake to insert charts and tables. [See the screencast](http://screencast.com/t/ZJ1u3CvKF5uq)
 
+Presentation about Shortcake by Stanislav Khromov [@khromov](https://github.com/khromov)  
+[Video](https://www.youtube.com/watch?v=K_xLdI1102I) | [Slides](https://docs.google.com/presentation/d/1CMe52hoZSTfBM9KAjGxcMLqOe6lFBXNOzThRvijWUSw/edit?usp=sharing)
+
 WordPress.org Plugins:
 
 * [BeerXML Shortcode](https://wordpress.org/plugins/beerxml-shortcode/)

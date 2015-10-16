@@ -2,7 +2,7 @@
 
 Shortcake implements a slightly modified version of
 [carldanley/wp-js-hooks](https://github.com/carldanley/WP-JS-Hooks) to
-provide listenable actions which triggered when an attribute updates.
+provide listenable actions which are triggered when an attribute updates.
 
 To register an attribute update listener, start by enqueueing a javascript
 file on the `enqueue_shortcode_ui` hook:

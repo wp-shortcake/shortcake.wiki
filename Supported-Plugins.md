@@ -9,5 +9,6 @@ These plugins have integrated Shortcake support:
 * [MDL Shortcodes](https://wordpress.org/plugins/mdl-shortcodes/)
 * [Event Post](https://wordpress.org/plugins/event-post/)
 * [Google Docs Shortcode](https://wordpress.org/plugins/google-docs-shortcode/)
+* [TK SmugMug Slideshow Shortcode](https://wordpress.org/plugins/tk-smugmug-slideshow-shortcode/)
 
 Add your own!

@@ -11,3 +11,4 @@ WordPress.org Plugins:
 * [Shortcake Bakery](https://wordpress.org/plugins/shortcake-bakery/)
 * [MDL Shortcodes](https://wordpress.org/plugins/mdl-shortcodes/)
 * [TK SmugMug Slideshow Shortcode](https://wordpress.org/plugins/tk-smugmug-slideshow-shortcode/)
+* [MaxButtons](https://wordpress.org/plugins/maxbuttons/)

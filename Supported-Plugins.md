@@ -11,6 +11,7 @@ These plugins have integrated Shortcake support:
 * [Google Docs Shortcode](https://wordpress.org/plugins/google-docs-shortcode/)
 * [TK SmugMug Slideshow Shortcode](https://wordpress.org/plugins/tk-smugmug-slideshow-shortcode/)
 * [Architect](http://architect4wp.com/)
+* [MailChimp for WordPress](https://wordpress.org/plugins/mailchimp-for-wp/)
 
 The [Debug Bar Shortcodes](https://wordpress.org/plugins/debug-bar-shortcodes/) plugin has Shortcake support since v2.0 in that it uses information provided to Shortcake to provide details about the registered shortcodes. Useful for debugging.
 

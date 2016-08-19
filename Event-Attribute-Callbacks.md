@@ -62,3 +62,10 @@ depending on the selected value:
     wp.shortcake.hooks.addAction( 'myshortcode.selectfield', updateSelectFieldListener );
 
 
+To register a listener to the shortcake layout render or destroy events, there are 3 hooks available:
+
+    wp.shortcake.hooks.addAction( 'shortcode-ui.render_edit', updateEditScreenRenderListener );
+    wp.shortcake.hooks.addAction( 'shortcode-ui.render_new', updateNewScreenRenderListener );
+    wp.shortcake.hooks.addAction( 'shortcode-ui.render_destroy', updateDestroyScreenRenderListener );
+
+An example implementation with these hooks can be viewed here: [richtext.js](https://github.com/xwp/wp-shortcode-ui-richtext/blob/master/js/richtext.js), as part of the [Shortcake (Shortcode UI) Richtext plugin](https://github.com/xwp/wp-shortcode-ui-richtext/).

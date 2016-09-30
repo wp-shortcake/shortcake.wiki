@@ -1,5 +1,5 @@
 These plugins have integrated Shortcake support:
-* [Advanced Responsive Video Embedder](https://nextgenthemes.com/plugins/advanced-responsive-video-embedder-pro/) (upcoming version, currently in beta) [wp.org link](https://wordpress.org/plugins/advanced-responsive-video-embedder/)
+* [Advanced Responsive Video Embedder](https://nextgenthemes.com/plugins/advanced-responsive-video-embedder-pro/) [wp.org link](https://wordpress.org/plugins/advanced-responsive-video-embedder/)
 * [BeerXML Shortcode](https://github.com/dbspringer/beerxml-plugin)
   * See: https://github.com/dbspringer/beerxml-plugin/blob/master/includes/admin.php#L194
 * [Auto iFrame](https://wordpress.org/plugins/auto-iframe/)

@@ -14,6 +14,7 @@ These plugins have integrated Shortcake support:
 * [Architect](http://architect4wp.com/)
 * [MailChimp for WordPress](https://wordpress.org/plugins/mailchimp-for-wp/)
 * [Page Builder Sandwich](https://github.com/gambitph/Page-Builder-Sandwich)
+* [GD Rating System](https://rating.dev4press.com/)
 
 The [Debug Bar Shortcodes](https://wordpress.org/plugins/debug-bar-shortcodes/) plugin has Shortcake support since v2.0 in that it uses information provided to Shortcake to provide details about the registered shortcodes. Useful for debugging.
 

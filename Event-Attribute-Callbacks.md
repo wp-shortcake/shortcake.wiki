@@ -8,7 +8,7 @@ To register an attribute update listener, start by enqueueing a javascript
 file on the `enqueue_shortcode_ui` hook:
 
     add_action( 'enqueue_shortcode_ui', function() { 
-        wp_enqueue_script( 'my-shortcode-ui', plugin_dir_url( __FILE__ ) . 'my-shortcode-ui.js' );
+        wp_enqueue_script( 'my-shortcode-ui', plugin_dir_url( __FILE__ ) . 'my-shortcode-ui.js', array( 'shortcode-ui' ) );
     });
 
 In that file, call `wp.shortcake.hooks.addAction()` to attach a listener

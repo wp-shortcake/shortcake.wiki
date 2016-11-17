@@ -3,6 +3,7 @@ Here's how you can use a `select` field with pre-populated options within the re
 ```php
 array(
     'label' => 'Field Label',
+    'description' => 'Description shown below the field. HTML tags possible.',
     'attr' => 'yourshortcodeattribute',
     'type' => 'select',
     'options' => array(

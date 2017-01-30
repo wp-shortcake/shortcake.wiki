@@ -12,6 +12,5 @@ WordPress.org Plugins:
 * [ARVE Advanced Responsive Video Embedder](https://nextgenthemes.com/plugins/advanced-responsive-video-embedder-pro/) [wp.org link](https://wordpress.org/plugins/advanced-responsive-video-embedder/)
 * [BeerXML Shortcode](https://wordpress.org/plugins/beerxml-shortcode/)
 * [Shortcake Bakery](https://wordpress.org/plugins/shortcake-bakery/)
-* [MDL Shortcodes](https://wordpress.org/plugins/mdl-shortcodes/)
 * [TK SmugMug Slideshow Shortcode](https://wordpress.org/plugins/tk-smugmug-slideshow-shortcode/)
 * [MaxButtons](https://wordpress.org/plugins/maxbuttons/)

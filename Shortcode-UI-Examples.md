@@ -5,7 +5,7 @@ Per Søderlind [@soderlind](https://twitter.com/soderlind) uses Shortcake to ins
 Presentation about Shortcake by Stanislav Khromov [@khromov](https://github.com/khromov)  
 [Video](https://www.youtube.com/watch?v=K_xLdI1102I) | [Slides](https://docs.google.com/presentation/d/1CMe52hoZSTfBM9KAjGxcMLqOe6lFBXNOzThRvijWUSw/edit?usp=sharing)
 
-[Content management with blokks based on Shortcake](https://github.com/blokk-people/blokk) - an experiement
+[Content management with blokks based on Shortcake](https://github.com/blokk-people/blokk) - an experiment
 
 WordPress.org Plugins:
 
@@ -14,3 +14,4 @@ WordPress.org Plugins:
 * [Shortcake Bakery](https://wordpress.org/plugins/shortcake-bakery/)
 * [TK SmugMug Slideshow Shortcode](https://wordpress.org/plugins/tk-smugmug-slideshow-shortcode/)
 * [MaxButtons](https://wordpress.org/plugins/maxbuttons/)
+* [JS Widgets](https://wordpress.org/plugins/js-widgets/)

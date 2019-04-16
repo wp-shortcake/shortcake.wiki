@@ -1,2 +1,2 @@
 * list item
-1. 
+1. , checkbox, textarea, radio, select, email, url, number, date, attachment, color, post_select, term_select.

@@ -1,0 +1,1 @@
+https://github.com/wp-shortcake/shortcake.wiki.git
